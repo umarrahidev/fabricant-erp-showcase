@@ -11,8 +11,10 @@ Whether you're running a steel workshop, fabrication business, furniture factory
 - 📦 Inventory Management
 - 🏭 Production Management
 - 🛒 Purchase Management
-- 💰 Sales Management
+- 💰 POS Management
 - 👥 Customer Management
+- 👨‍💼 Staff Management
+- 🏪 Shop / Multi-Tenant Support
 - 🤝 Vendor Management
 - 📂 Category & Product Management
 - 📊 Dashboard & Business Analytics
@@ -22,7 +24,6 @@ Whether you're running a steel workshop, fabrication business, furniture factory
 - 🗑️ Soft Delete Support for Data Integrity
 - 🐳 Docker Deployment
 - 🛠️ RESTful API Architecture
-
 ---
 
 ## 🛠️ Technology Stack
