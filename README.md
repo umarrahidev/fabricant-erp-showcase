@@ -1,2 +1,3 @@
-# fabricant-erp-showcase
-A modern, Docker-ready ERP platform for managing inventory, purchasing, production, sales, customers, vendors, and business operations across manufacturing and supply chain industries.
+# Waqar Fabricant Management System (Development Branch)
+
+A scalable, production-ready business management system designed for steel and manufacturing operations. This platform streamlines daily workflows including product management, sales (POS), customers, expenses, and staff operations.

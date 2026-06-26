@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* #ffffff */
+    --foreground: 0 0% 9%; /* #171717 */
+
+    /* Brand Primary #171717 -> HSL 0 0% 9% */
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 100%; /* #ffffff */
+
+    /* Secondary: Gray */
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 9%;
+
+    /* Muted: Light gray */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 9%;
+
+    /* Border: Light gray */
+    --border: 0 0% 90%;
+
+    --radius: 0.5rem;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  p {
+    @apply text-base text-muted-foreground;
+  }
+}
+
+/* Sidebar scrollbar customization */
+.sidebar-nav {
+  scrollbar-width: thin;
+  scrollbar-color: #9ca3af #374151;
+}
+
+.sidebar-nav::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.sidebar-nav::-webkit-scrollbar-track {
+  background: #374151;
+  border-radius: 10px;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 10px;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb:hover {
+  background: #d1d5db;
+}
+
